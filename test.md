@@ -2,9 +2,12 @@ Welcome to the melee wiki!
 
 jjtest
 
+Here is a simple flow chart:
 
-
-
-
-
-sadfasdf
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
